@@ -1,0 +1,15 @@
+{
+  "event": "payment.captured",
+  "payload": {
+    "payment": {
+      "entity": {
+        "id": "pay_test_12345",
+        "order_id": "order_SCXna54QAWAOWK",
+        "amount": 100,
+        "status": "captured",
+        "method": "upi",
+        "created_at": 1700000000
+      }
+    }
+  }
+}
